@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { AmbientSound } from "@/components/audience/AmbientSound";
+import { IntroProvider } from "@/components/intro/IntroProvider";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { ReloadToLanding } from "@/components/layout/ReloadToLanding";
@@ -15,7 +16,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
   if (isAdmin) return <>{children}</>;
 
   return (
-    <>
+    <IntroProvider>
       <div className="grain" aria-hidden="true" />
       <div className="vignette" aria-hidden="true" />
       <ReloadToLanding />
@@ -25,6 +26,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       {children}
       <Footer />
       <AmbientSound />
-    </>
+    </IntroProvider>
   );
 }

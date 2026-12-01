@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { footerGroups, footerLegal, footerSocial, platform } from "@/data/site";
+import { useIntro } from "@/components/intro/IntroProvider";
 import { useLanguage } from "@/components/layout/LanguageProvider";
 function InstagramIcon() {
   return (
@@ -37,16 +38,26 @@ const socialIcons: Record<string, typeof InstagramIcon> = {
 
 export function Footer() {
   const { loc, t, locale } = useLanguage();
+  const { replayIntro } = useIntro();
 
   return (
     <footer className="relative border-t border-ivory/10 bg-ink">
       <div className="mx-auto max-w-[1680px] px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
-          <p className="font-serif text-[2.15rem] leading-[0.92] tracking-[0.08em] text-ivory sm:col-span-2 lg:col-span-1 lg:text-[2.4rem]">
-            ECHOES
-            <br />
-            OF MEMORIES
-          </p>
+          <div className="sm:col-span-2 lg:col-span-1">
+            <p className="font-serif text-[2.15rem] leading-[0.92] tracking-[0.08em] text-ivory lg:text-[2.4rem]">
+              ECHOES
+              <br />
+              OF MEMORIES
+            </p>
+            <button
+              type="button"
+              onClick={replayIntro}
+              className="label-meta mt-6 text-gilt/90 transition-colors hover:text-gilt"
+            >
+              {t("watchIntroFilm")}
+            </button>
+          </div>
 
           <nav aria-label="Footer" className="contents">
             {footerGroups.map((group) => (

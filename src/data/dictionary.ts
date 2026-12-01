@@ -493,9 +493,23 @@ export const ui = {
   likedIntroduction: { en: "Liked", hi: "पसंद किया" },
   likeFailed: { en: "The like could not be saved.", hi: "पसंद सहेजी नहीं जा सकी।" },
 
-  launchTicker: { en: "Launching 16 November 2026, 7 PM", hi: "प्रक्षेपण 16 नवम्बर 2026, शाम 7 बजे" },
-  launchTickerLabel: { en: "Launching", hi: "प्रक्षेपण" },
-  launchTickerDate: { en: "16 November 2026, 7 PM", hi: "16 नवम्बर 2026, शाम 7 बजे" },
+  skipIntro: { en: "SKIP INTRO →", hi: "परिचय छोड़ें →" },
+  watchIntroFilm: { en: "Watch intro film", hi: "परिचय फिल्म देखें" },
+  introAria: { en: "Cinematic introduction", hi: "सिनेमाई परिचय" },
+  introEyebrow: { en: "A cinematic opening", hi: "एक सिनेमाई आरम्भ" },
+  introLaunchEn: { en: "LAUNCHED ON 16 NOV 2026", hi: "LAUNCHED ON 16 NOV 2026" },
+  introLaunchHi: { en: "16 नवंबर 2026 को लोकार्पित", hi: "16 नवंबर 2026 को लोकार्पित" },
+  introVideoLabel: { en: "Official launch film", hi: "आधिकारिक लोकार्पण फिल्म" },
+  introLoading: { en: "Loading the film", hi: "फिल्म लोड हो रही है" },
+  introVideoFailed: {
+    en: "The launch film could not be played in this browser.",
+    hi: "इस ब्राउज़र में लोकार्पण फिल्म नहीं चलाई जा सकी।",
+  },
+  introEnableSound: { en: "Tap for sound", hi: "ध्वनि के लिए स्पर्श करें" },
+
+  launchTicker: { en: "LAUNCHED ON 16 NOV 2026", hi: "16 नवंबर 2026 को लोकार्पित" },
+  launchTickerLabel: { en: "LAUNCHED ON", hi: "16 नवंबर 2026 को" },
+  launchTickerDate: { en: "16 NOV 2026", hi: "लोकार्पित" },
   joinEyebrow: { en: "Launch", hi: "प्रक्षेपण" },
   joinHeading: { en: "Be Part of the Journey", hi: "यात्रा का हिस्सा बनें" },
   joinBody: {

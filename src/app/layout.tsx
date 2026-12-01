@@ -84,6 +84,9 @@ export default function RootLayout({
         <Script id="loi-locale" strategy="beforeInteractive">
           {`try{if(localStorage.getItem('loi-locale')==='hi')document.documentElement.lang='hi'}catch(e){}`}
         </Script>
+        <Script id="loi-intro" strategy="beforeInteractive">
+          {`try{var p=location.pathname;if(p==='/'||p==='')document.documentElement.setAttribute('data-intro','pending')}catch(e){}`}
+        </Script>
         <Script id="loi-theme" strategy="beforeInteractive">
           {themeBootScript}
         </Script>

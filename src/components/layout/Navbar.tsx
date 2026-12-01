@@ -9,6 +9,7 @@ import { AccountLink } from "@/components/layout/AccountLink";
 import { LanguageSwitch } from "@/components/layout/LanguageSwitch";
 import { LaunchTicker } from "@/components/layout/LaunchTicker";
 import { ThemeSwitch } from "@/components/layout/ThemeSwitch";
+import { useIntro } from "@/components/intro/IntroProvider";
 import { useLanguage } from "@/components/layout/LanguageProvider";
 import { cn } from "@/lib/utils";
 import { easeCinematic } from "@/lib/motion";
@@ -57,6 +58,7 @@ export function Navbar() {
   const pathname = usePathname();
   const reduce = useHydratedReducedMotion();
   const { loc, t } = useLanguage();
+  const { replayIntro } = useIntro();
   const [scrolled, setScrolled] = useState(false);
   const [openPath, setOpenPath] = useState<string | null>(null);
   const [moreOpen, setMoreOpen] = useState(false);
@@ -153,6 +155,18 @@ export function Navbar() {
                         </Link>
                       </li>
                     ))}
+                    <li>
+                      <button
+                        type="button"
+                        className="label-meta block w-full px-5 py-2 text-left text-muted transition-colors hover:bg-ivory/5 hover:text-ivory"
+                        onClick={() => {
+                          setMoreOpen(false);
+                          replayIntro();
+                        }}
+                      >
+                        {t("watchIntroFilm")}
+                      </button>
+                    </li>
                   </ul>
                 </motion.div>
               ) : null}
@@ -239,6 +253,18 @@ export function Navbar() {
                     </Link>
                   </li>
                 ))}
+                <li>
+                  <button
+                    type="button"
+                    className="label-meta py-1 text-left text-ivory/85"
+                    onClick={() => {
+                      setOpenPath(null);
+                      replayIntro();
+                    }}
+                  >
+                    {t("watchIntroFilm")}
+                  </button>
+                </li>
               </ul>
             </div>
           </motion.div>
