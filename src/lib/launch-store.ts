@@ -41,7 +41,7 @@ type LikeDocument = { _id: string; subject: "introduction"; createdAt: string };
 type FilmDocument = FilmAssets & { _id: "introduction" };
 
 const defaultVideo =
-  "https://orion-led-quotations.s3.ap-south-1.amazonaws.com/quotations/Book+content+/WhatsApp+Video+2026-11-14+at+12.17.10.mp4";
+  "https://bookassests-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Video+2026-12-10+at+15.19.44.mp4";
 const defaultPoster = "/images/stills/grandmother.jpg";
 
 function initialFilm(): FilmAssets {

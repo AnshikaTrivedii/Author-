@@ -39,7 +39,7 @@ export function WorksLibrary({ works }: { works: Work[] }) {
               </Link>
               <div className="lg:col-span-6 lg:col-start-7">
                 <p className="label-meta text-gilt">
-                  {t("workLabel")} {work.number} · {work.id}
+                  {t("workLabel")} {work.number}
                 </p>
                 <h2 className="mt-4 font-serif text-4xl sm:text-5xl">
                   <Link href={`/works/${work.slug}`}>{loc(work.title)}</Link>

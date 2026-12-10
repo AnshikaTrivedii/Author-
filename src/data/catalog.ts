@@ -172,39 +172,7 @@ function freeWork(
 
 export const catalogWorks: Work[] = [
   {
-    ...freeWork("work-01", "01", bookOne.image, bookOne.imageAlt),
-    slug: bookOne.slug,
-    title: bookOne.title,
-    subtitle: bookOne.tagline,
-    description: bookOne.proposition,
-    about: bookOne.about,
-    image: bookOne.image,
-    hindi: publishedEdition("hi", "Smritiyon_Ki_Anugoonj_Hindi.pdf"),
-    english: publishedEdition("en", "Echoes_of_Memories_English-pdfa-3u.pdf"),
-    audio: voiceover(
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C+Hindi+Voiceover_.mp3",
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C++English+Voiceover.mp3",
-      bookOne.image,
-    ),
-    film: {
-      ...film("free"),
-      title: bookOne.title,
-      poster: "/images/stills/family-photo.jpg",
-    },
-    credits: {
-      ...pendingCredits,
-      writtenBy: bookOne.author,
-      narratedBy: bookOne.author,
-    },
-    whatYouReceive: [
-      { en: "Hindi Edition — FREE", hi: "हिन्दी संस्करण — निःशुल्क" },
-      { en: "English Edition — FREE", hi: "अंग्रेज़ी संस्करण — निःशुल्क" },
-      { en: "Author's Voice — FREE", hi: "लेखक की आवाज़ — निःशुल्क" },
-      { en: "Short Film — FREE", hi: "लघु फिल्म — निःशुल्क" },
-    ],
-  },
-  {
-    ...freeWork("work-02", "02", questionsBook.image, questionsBook.imageAlt),
+    ...freeWork("work-02", "01", questionsBook.image, questionsBook.imageAlt),
     slug: questionsBook.slug,
     title: questionsBook.title,
     subtitle: questionsBook.subtitle,
@@ -234,7 +202,7 @@ export const catalogWorks: Work[] = [
     ],
   },
   {
-    ...freeWork("work-04", "03", differentStory.image, differentStory.imageAlt),
+    ...freeWork("work-04", "02", differentStory.image, differentStory.imageAlt),
     slug: differentStory.slug,
     title: differentStory.title,
     subtitle: differentStory.subtitle,
@@ -275,6 +243,41 @@ export const catalogWorks: Work[] = [
         price: freeMoney,
         accessType: "ONLINE",
       },
+    ],
+  },
+  {
+    ...freeWork("work-01", "03", bookOne.image, bookOne.imageAlt),
+    slug: bookOne.slug,
+    title: {
+      en: "Preface — Echoes of memories",
+      hi: "प्रस्तावना — स्मृतियों की अनुगूँज",
+    },
+    subtitle: bookOne.tagline,
+    description: bookOne.proposition,
+    about: bookOne.about,
+    image: bookOne.image,
+    hindi: publishedEdition("hi", "Smritiyon_Ki_Anugoonj_Hindi.pdf"),
+    english: publishedEdition("en", "Echoes_of_Memories_English-pdfa-3u.pdf"),
+    audio: voiceover(
+      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C+Hindi+Voiceover_.mp3",
+      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C++English+Voiceover.mp3",
+      bookOne.image,
+    ),
+    film: {
+      ...film("free"),
+      title: bookOne.title,
+      poster: "/images/stills/family-photo.jpg",
+    },
+    credits: {
+      ...pendingCredits,
+      writtenBy: bookOne.author,
+      narratedBy: bookOne.author,
+    },
+    whatYouReceive: [
+      { en: "Hindi Edition — FREE", hi: "हिन्दी संस्करण — निःशुल्क" },
+      { en: "English Edition — FREE", hi: "अंग्रेज़ी संस्करण — निःशुल्क" },
+      { en: "Author's Voice — FREE", hi: "लेखक की आवाज़ — निःशुल्क" },
+      { en: "Short Film — FREE", hi: "लघु फिल्म — निःशुल्क" },
     ],
   },
   {
