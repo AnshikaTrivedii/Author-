@@ -180,11 +180,7 @@ export const catalogWorks: Work[] = [
     about: bookOne.about,
     image: bookOne.image,
     hindi: publishedEdition("hi", "Smritiyon_Ki_Anugoonj_Hindi.pdf"),
-    english: {
-      ...publishedEdition("en", "Echoes_of_Memories_English.pdf"),
-      fileKey:
-        "https://orion-led-quotations.s3.ap-south-1.amazonaws.com/quotations/Book+content+/Echoes_of_Memories_English.pdf",
-    },
+    english: publishedEdition("en", "Echoes_of_Memories_English-pdfa-3u.pdf"),
     audio: voiceover(
       "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C+Hindi+Voiceover_.mp3",
       "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C++English+Voiceover.mp3",
