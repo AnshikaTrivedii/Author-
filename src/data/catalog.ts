@@ -38,7 +38,7 @@ function publishedEdition(language: "hi" | "en", file: string): Edition {
   return {
     ...edition(language, label, "free"),
     status: "published",
-    fileKey: `https://bookassests-bucket.s3.us-east-1.amazonaws.com/${file}`,
+    fileKey: `https://bookmedia-assests.s3.ap-south-1.amazonaws.com/${file}`,
   };
 }
 function edition(
@@ -181,8 +181,8 @@ export const catalogWorks: Work[] = [
     hindi: publishedEdition("hi", "Ek_Sawal_Apne_Aap_Se_Hindi.pdf"),
     english: publishedEdition("en", "A_Question_for_Myself_English.pdf"),
     audio: voiceover(
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2+%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87+%E0%A4%86%E0%A4%AA+%E0%A4%B8%E0%A5%87+hindi+Voiceover.mp3",
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2+%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87+%E0%A4%86%E0%A4%AA+%E0%A4%B8%E0%A5%87+English+Voiceover.mp3",
+      "https://bookmedia-assests.s3.ap-south-1.amazonaws.com/%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2+%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87+%E0%A4%86%E0%A4%AA+%E0%A4%B8%E0%A5%87+hindi+Voiceover.mp3",
+      "https://bookmedia-assests.s3.ap-south-1.amazonaws.com/%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%B2+%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87+%E0%A4%86%E0%A4%AA+%E0%A4%B8%E0%A5%87+English+Voiceover.mp3",
       questionsBook.image,
     ),
     film: {
@@ -211,8 +211,8 @@ export const catalogWorks: Work[] = [
     hindi: publishedEdition("hi", "Kya_Aapki_Kahani_Alag_Hai_Hindi.pdf"),
     english: publishedEdition("en", "Is_Your_Story_Different_English.pdf"),
     audio: voiceover(
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/Video.Guru_20261114-112815410.mp3",
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Audio+2026-12-10+at+12.33.28.mp3",
+      "https://bookmedia-assests.s3.ap-south-1.amazonaws.com/Video.Guru_20261114-112815410.mp3",
+      "https://bookmedia-assests.s3.ap-south-1.amazonaws.com/WhatsApp+Audio+2026-12-10+at+12.33.28.mp3",
       differentStory.image,
     ),
     film: {
@@ -259,8 +259,8 @@ export const catalogWorks: Work[] = [
     hindi: publishedEdition("hi", "Smritiyon_Ki_Anugoonj_Hindi.pdf"),
     english: publishedEdition("en", "Echoes_of_Memories_English-pdfa-3u.pdf"),
     audio: voiceover(
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C+Hindi+Voiceover_.mp3",
-      "https://bookassests-bucket.s3.us-east-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C++English+Voiceover.mp3",
+      "https://bookmedia-assests.s3.ap-south-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C+Hindi+Voiceover_.mp3",
+      "https://bookmedia-assests.s3.ap-south-1.amazonaws.com/%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%97%E0%A5%82%E0%A4%81%E0%A4%9C++English+Voiceover.mp3",
       bookOne.image,
     ),
     film: {

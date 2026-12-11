@@ -33,7 +33,7 @@ export const platform: Platform = {
   ogImage: "/images/og/legacy-of-india.jpg",
   heroImage: "/images/hero/echoes-hero.jpg",
   heroVideo:
-    "https://bookassests-bucket.s3.us-east-1.amazonaws.com/WhatsApp+Video+2026-12-10+at+15.19.44.mp4",
+    "https://bookmedia-assests.s3.ap-south-1.amazonaws.com/WhatsApp+Video+2026-12-10+at+15.19.44.mp4",
   creatorName: "Sanjay Kumar Rai",
   creatorNameHi: "संजय कुमार राय",
   contactEmail: "contact@[domain].com",
